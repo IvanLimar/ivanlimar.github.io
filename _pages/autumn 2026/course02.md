@@ -19,7 +19,7 @@ classes: wide
 
 # Зачёт/экзамен
 
-*To be announced*
+- [Список вопросов](https://drive.google.com/file/d/1z2-N57yEKZlUHpS88ewCr6z3i0xHmVoM/view)
 
 # Задачи
 
