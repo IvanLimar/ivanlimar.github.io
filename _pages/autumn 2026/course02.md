@@ -19,7 +19,7 @@ classes: wide
 
 # Зачёт/экзамен
 
-*To be announced*
+- [Список вопросов](https://drive.google.com/file/d/1z2-N57yEKZlUHpS88ewCr6z3i0xHmVoM/view)
 
 # Задачи
 
@@ -670,71 +670,37 @@ $$
 ## Набор 11
 
 1. Используя формулу Ито, вычислите стохастический интеграл
-
-  $$\int_0^T W^n(s)dW(s), \quad n\in\mathbb N,\quad n\geq 2.$$
-
-  Hint: $$F(t,x)=x^{n+1}$$.
-
+$$\int_0^T W^n(s)dW(s), \quad n\in\mathbb N,\quad n\geq 2.$$
+Hint: $$F(t,x)=x^{n+1}$$.
 2. Используя формулу Ито, вычислите стохастический интеграл
-
-  $$\int_0^T \sin W(s)dW(s).$$
-
-  Hint: $$F(t,x)=\cos x$$.
-
+$$\int_0^T \sin W(s)dW(s).$$
+Hint: $$F(t,x)=\cos x$$.
 3. Используя формулу Ито, вычислите стохастический интеграл
-
-  $$\int_0^T sW(s)dW(s).$$
-
-  Hint: $$F(t,x)=tx^2$$.
-
-4 Используя формулу Ито, вычислите стохастический интеграл
-
-  $$\int_0^T \left(W^2(s)-s\right)dW(s).$$
-
-  Hint: $$F(t,x)=x^3-3tx$$.
-
+$$\int_0^T sW(s)dW(s).$$
+Hint: $$F(t,x)=tx^2$$.
+4. Используя формулу Ито, вычислите стохастический интеграл
+$$\int_0^T \left(W^2(s)-s\right)dW(s).$$
+Hint: $$F(t,x)=x^3-3tx$$.
 5. Используя формулу Ито, вычислите стохастический интеграл
-
-  $$\int_0^T e^{\sigma W(s)-\sigma^2s/2}dW(s), \quad \sigma\neq 0.$$
-
-  Hint: $$F(t,x)=e^{\sigma x-\sigma^2t/2}$$.
-
+$$\int_0^T e^{\sigma W(s)-\sigma^2s/2}dW(s), \quad \sigma\neq 0.$$
+Hint: $$F(t,x)=e^{\sigma x-\sigma^2t/2}$$.
 6. Используя формулу Ито, найдите решение стохастического дифференциального уравнения
-
-  $$dX(t)=\mu X(t)dt+\sigma X(t)dW(t),$$
-
-  с начальным условием $$X(0)=x_0>0$$.
-
-  Hint: $$F(t,x)=\ln x$$.
-
+$$dX(t)=\mu X(t)dt+\sigma X(t)dW(t),$$
+с начальным условием $$X(0)=x_0>0$$.
+Hint: $$F(t,x)=\ln x$$.
 7. Используя формулу Ито, найдите решение стохастического дифференциального уравнения
-
-  $$dX(t)=-\mu X(t)dt+\sigma dW(t),$$
-
-  с начальным условием $$X(0)=x_0$$.
-
-  Hint: $$F(t,x)=e^{\mu t}x$$.
-
+$$dX(t)=-\mu X(t)dt+\sigma dW(t),$$
+с начальным условием $$X(0)=x_0$$.
+Hint: $$F(t,x)=e^{\mu t}x$$.
 8. Используя формулу Ито, найдите решение стохастического дифференциального уравнения
-
-  $$dX(t)=\frac{\beta-X(t)}{T-t}dt+dW(t), \quad 0\leq t<T,$$
-
-  с начальным условием $$X(0)=x_0$$.
-
-  Hint: $$F(t,x)=\frac{\beta-x}{T-t}$$.
-
+$$dX(t)=\frac{\beta-X(t)}{T-t}dt+dW(t), \quad 0\leq t<T,$$
+с начальным условием $$X(0)=x_0$$.
+Hint: $$F(t,x)=\frac{\beta-x}{T-t}$$.
 9. Используя формулу Ито, найдите решение стохастического дифференциального уравнения
-
-  $$dX(t)=\frac{\sigma^2}{2}X(t)dt+\sigma\sqrt{1+X^2(t)}dW(t),$$
-
-  с начальным условием $$X(0)=x_0$$.
-
-  Hint: $$F(t,x)=\operatorname{arsinh}x$$.
-
+$$dX(t)=\frac{\sigma^2}{2}X(t)dt+\sigma\sqrt{1+X^2(t)}dW(t),$$
+с начальным условием $$X(0)=x_0$$.
+Hint: $$F(t,x)=\operatorname{arsinh}x$$.
 10. Используя формулу Ито, найдите решение стохастического дифференциального уравнения
-
-  $$dX(t)=\left(\frac{\sigma^2}{2}-\mu\ln X(t)\right)X(t)dt+\sigma X(t)dW(t),$$
-
-  с начальным условием $$X(0)=x_0>0$$.
-
-  Hint: $$F(t,x)=e^{\mu t}\ln x$$.
+$$dX(t)=\left(\frac{\sigma^2}{2}-\mu\ln X(t)\right)X(t)dt+\sigma X(t)dW(t),$$
+с начальным условием $$X(0)=x_0>0$$.
+Hint: $$F(t,x)=e^{\mu t}\ln x$$.
