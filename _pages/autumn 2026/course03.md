@@ -43,6 +43,7 @@ classes: wide
 # Теория
 
  - [Часть 1](https://drive.google.com/file/d/1A-dmTCVeZpabg_CJpu5ox0vOcTMgTx6x/view)
+ - [Часть 2](https://drive.google.com/file/d/1DStEpOW5KoAjFdRDOZh4g80GITm1_Iif/view)
 
 # Задачи
 
